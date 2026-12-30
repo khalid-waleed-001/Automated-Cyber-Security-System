@@ -1,0 +1,14 @@
+# Virtual environment (large, recreate via requirements.txt)
+streamlit_env/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+
+# Runtime logs and local secrets
+logs/
+.env
+
+# Local database file (remove this line if you want to upload sample data)
+database/incident_history.db
+datasets/**/*.csv
