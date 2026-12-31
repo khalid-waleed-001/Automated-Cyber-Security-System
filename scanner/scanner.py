@@ -19,7 +19,7 @@ try:
 
 except ImportError:
 
-    from feature_extraction import extract_features
+    from scanner.feature_extraction import extract_features
 
     from prediction import predict_activity, get_expected_features
 
